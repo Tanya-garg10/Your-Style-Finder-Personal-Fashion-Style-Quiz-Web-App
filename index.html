@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>💄 Your Style Finder – Discover Your Fashion Identity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- ========== LANDING SCREEN ========== -->
+    <section id="landing" class="screen active" aria-label="Welcome">
+      <div class="landing-content">
+        <span class="landing-emoji" aria-hidden="true">💄</span>
+        <h1>Your Style Finder</h1>
+        <p class="tagline">Discover your unique fashion identity in under a minute.</p>
+        <p class="subtitle">Answer 5 quick questions and we'll reveal the style that fits <em>you</em>.</p>
+        <button id="start-btn" class="btn btn-primary" aria-label="Start the style quiz">
+          Find My Style
+          <span class="btn-arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+      <div class="landing-decoration" aria-hidden="true">
+        <span class="float-icon float-1">👗</span>
+        <span class="float-icon float-2">👠</span>
+        <span class="float-icon float-3">🕶️</span>
+        <span class="float-icon float-4">👜</span>
+        <span class="float-icon float-5">✨</span>
+      </div>
+    </section>
+
+    <!-- ========== QUIZ SCREEN ========== -->
+    <section id="quiz" class="screen" aria-label="Style quiz">
+      <div class="quiz-container">
+        <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <p class="question-counter" id="question-counter" aria-live="polite">Question 1 of 5</p>
+        <h2 class="question-text" id="question-text"></h2>
+        <div class="options-grid" id="options-grid" role="radiogroup" aria-label="Choose an option"></div>
+        <div class="quiz-nav">
+          <button id="prev-btn" class="btn btn-secondary" aria-label="Previous question" disabled>← Back</button>
+          <button id="next-btn" class="btn btn-primary" aria-label="Next question" disabled>
+            Next <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== RESULT SCREEN ========== -->
+    <section id="result" class="screen" aria-label="Your style result">
+      <div class="result-container">
+        <span class="result-emoji" id="result-emoji" aria-hidden="true"></span>
+        <p class="result-label">Your Style Is</p>
+        <h2 class="result-title" id="result-title"></h2>
+        <p class="result-description" id="result-description"></p>
+        <div class="result-traits" id="result-traits" aria-label="Style traits"></div>
+        <div class="result-palette" id="result-palette" aria-label="Suggested color palette"></div>
+        <div class="result-actions">
+          <button id="retake-btn" class="btn btn-secondary" aria-label="Retake the quiz">Retake Quiz</button>
+          <button id="share-btn" class="btn btn-primary" aria-label="Share your result">Share Result ✨</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
